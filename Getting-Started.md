@@ -1,37 +1,51 @@
-A basic example to get you started:
+In the following example, we'll create a Foxhole Button control.
 
-    // EMBEDDED_ATLAS_BITMAP, EMBEDDED_ATLAS_XML, and EMBEDDED_FONT_XML refer to files included with [Embed] metadata.
+First, let's create a couple of things we'll need from Starling. We need a texture atlas for the button's skins and the font image. We also need a BitmapFont. 
+
     var atlas:TextureAtlas = new TextureAtlas( Texture.fromBitmap( new EMBEDDED_ATLAS_BITMAP() ), XML( new EMBEDDED_FONT_XML() ) );
     var font:BitmapFont = new BitmapFont( atlas.getTexture( "font-texture-from-atlas" ), XML( new EMBEDDED_FONT_XML() ) );
-    
+
+The constants `EMBEDDED_ATLAS_BITMAP`, `EMBEDDED_ATLAS_XML`, and `EMBEDDED_FONT_XML` refer to hypothetical files included with `[Embed]` metadata that is not shown here.
+
+Next, create the button and set it's label:
+
     var button:Button = new Button();
     button.label = "Click Me";
     
-    // styles and skins are set directly as properties
+Foxhole's styling system is nice and basic. No calls to `getStyle()` and `setStyle()`. Instead, all styles and skins are properties on the control.
+
     button.verticalAlign = Button.VERTICAL_ALIGN_MIDDLE;
     button.horizontalAlign = Button.HORIZONTAL_ALIGN_CENTER;
 
-    // BitmapFontTextFormat expands on the options available to BitmapFont
-    // NaN for the font size means that the text should use the default size of the BitmapFont
+The `verticalAlign` and `horizontalAlign` properties refer to the button's content (the label and optional icon). If you use an icon skin, you can also set the icon's position, but we'll skip that in this example.
+
+The `BitmapFontTextFormat` class expands and overrides the options available to `BitmapFont` from Starling. You can override the font size and color, for instance. It isn't shown here, but you can also modify the letter spacing.
+
     button.textFormat = new BitmapFontTextFormat(font, NaN, 0x343434);
 
-    // the defaultSkin is used for any skin state that is missing (if upSkin, downSkin, etc. aren't defined).
-    // in general, skins may be any Starling display object (not just images).
+When we set the size to `NaN`, the button's label will use the default size from the `BitmapFont`.
+
+Now, let's set some skins for various button states.
+
     button.defaultSkin = new Image( atlas.getTexture( "button-up-skin" ) );
     button.downSkin = new Image( atlas.getTexture( "button-down-skin" ) );
+
+The `defaultSkin` property is used when any specific skin state is missing. In other words, if we don't define `upSkin`, then the button will try to use `defaultSkin` instead. This can be useful if multiple states use the same skin. In general, skins may be any Starling display object (not just images).
     
-    // signals instead of events
+To know when the button has been tapped or clicked, we listen to the `onRelease` signal. There is also an `onPress` signal to know when the button is touched and in a down state.
+
     button.onRelease.add( function( button:Button ):void
     {
-        trace( "clicked" );
+        trace( "tapped!" );
     });
     
+Foxhole controls are regular Starling display objects.
+
     this.addChild( button );
 
-    // the button will auto-size based on the first skin it displays, after being added to the display list.
-    // you may also set width and height manually, if you prefer.
+Notice that we didn't set dimensions of the button. The button will auto-size based on the first skin it displays, after we add it to the display list. You may also set the `width` and `height` properties manually, if you prefer.
 
-    // if you ever need to force a redraw, call validate(). for instance, we might want to know what the
-    // automatic values for width and height become, since we haven't set them ourselves.
+If you ever need to force a redraw of any Foxhole control, call `validate()`. For instance, since we're letting the button auto-size, we might want to know what `button.width` and `button.height` get changed to.
+
     button.validate();
     trace( button.width, button.height ); // same as width and height of the defaultSkin texture
