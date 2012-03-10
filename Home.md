@@ -1,1 +1,1 @@
-Welcome to the foxhole-starling wiki!
+[Getting Started with Foxhole for Starling](Getting-Started)
