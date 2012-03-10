@@ -1,1 +1,1 @@
-[Getting Started with Foxhole for Starling](Getting-Started)
+[Getting Started with Foxhole for Starling](wiki/Getting-Started)
