@@ -49,3 +49,5 @@ If you ever need to force a redraw of any Foxhole control, call `validate()`. Fo
 
     button.validate();
     trace( button.width, button.height ); // same as width and height of the defaultSkin texture
+
+For more sample code and some themes, check out the [Foxhole for Starling Examples](https://github.com/joshtynjala/foxhole-starling-examples).
