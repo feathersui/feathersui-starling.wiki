@@ -14,4 +14,4 @@ Once you're familiar with Starling, please follow the steps below to set up your
 6. Copy the source files from each of the required libraries into your **src** directory.
 7. Open your project's ***-app.xml** file. Inside the `<initialWindow>` section, add `<renderMode>direct</renderMode>`.
 
-Your project is ready. If you're unsure how to proceed, start by using the code in the Create your Game section of the [Starling First Steps Tutorial](http://gamua.com/starling/first-steps/). Then take a look at the [Foxhole Getting Started Tutorial](wiki/GettingStarted).
+Your project is ready. If you're unsure how to proceed, start by using the code in the Create your Game section of the [Starling First Steps Tutorial](http://gamua.com/starling/first-steps/). Then take a look at the [Foxhole Getting Started Tutorial](wiki/Getting-Started).
