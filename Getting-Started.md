@@ -5,7 +5,18 @@ First, let's create a couple of things we'll need from Starling. We need a textu
     var atlas:TextureAtlas = new TextureAtlas( Texture.fromBitmap( new EMBEDDED_ATLAS_BITMAP() ), XML( new EMBEDDED_ATLAS_XML() ) );
     var font:BitmapFont = new BitmapFont( atlas.getTexture( "font-texture-from-atlas" ), XML( new EMBEDDED_FONT_XML() ) );
 
-The constants `EMBEDDED_ATLAS_BITMAP`, `EMBEDDED_ATLAS_XML`, and `EMBEDDED_FONT_XML` refer to hypothetical files included with `[Embed]` metadata that is not shown here.
+The constants `EMBEDDED_ATLAS_BITMAP`, `EMBEDDED_ATLAS_XML`, and `EMBEDDED_FONT_XML` refer to files included with `[Embed]` metadata, like this:
+
+    [Embed(source="pathToAtlasImage.png")]
+    private static const EMBEDDED_ATLAS_BITMAP:Class;
+    
+    [Embed(source="pathToAtlasXml.xml",mimeType="application/octet-stream")]
+    private static const EMBEDDED_ATLAS_XML:Class;
+    
+    [Embed(source="pathToFntFile.fnt",mimeType="application/octet-stream")]
+    private static const EMBEDDED_FONT_XML:Class;
+
+The Atlas bitmap and XML files come from a _texture atlas_ generator, such as [TexturePacker](http://www.texturepacker.com/). The FNT file comes from a bitmap font generator, like [BMFont](http://www.angelcode.com/products/bmfont/) for Windows or [Glyph Designer](http://glyphdesigner.71squared.com/) on Mac OS X. In this case, we're assuming that the image generated for the bitmap font is included in the texture atlas too.
 
 Next, create the button and set it's label:
 
