@@ -3,6 +3,7 @@ In the following example, we'll create a Foxhole Button control.
 First, let's create a couple of things we'll need from Starling. We need a texture atlas for the button's skins and the font image. We also need a BitmapFont. 
 
     var atlas:TextureAtlas = new TextureAtlas( Texture.fromBitmap( new EMBEDDED_ATLAS_BITMAP() ), XML( new EMBEDDED_ATLAS_XML() ) );
+    
     var font:BitmapFont = new BitmapFont( atlas.getTexture( "font-texture-from-atlas" ), XML( new EMBEDDED_FONT_XML() ) );
 
 The constants `EMBEDDED_ATLAS_BITMAP`, `EMBEDDED_ATLAS_XML`, and `EMBEDDED_FONT_XML` refer to files included with `[Embed]` metadata, like this:
