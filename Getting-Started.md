@@ -33,7 +33,7 @@ The `verticalAlign` and `horizontalAlign` properties refer to the button's conte
 
 The `BitmapFontTextFormat` class expands and overrides the options available to `BitmapFont` from Starling. You can override the font size and color, for instance. It isn't shown here, but you can also modify the letter spacing.
 
-    button.textFormat = new BitmapFontTextFormat(font, NaN, 0x343434);
+    button.defaultTextFormat = new BitmapFontTextFormat(font, NaN, 0x343434);
 
 When we set the size to `NaN`, the button's label will use the default size from the `BitmapFont`.
 
