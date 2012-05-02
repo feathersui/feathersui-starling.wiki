@@ -4,7 +4,7 @@ First, please ensure that you're already familiar with the [Starling Framework](
 
 Once you're familiar with Starling, please follow the steps below to set up your first Foxhole for Starling project.
 
-1. Download the required libraries. These include [Foxhole for Starling](https://github.com/joshtynjala/foxhole-starling/), [Starling Framework 1.0](http://gamua.com/starling/download/), [GTween 2.01](http://gskinner.com/libraries/gtween/), and <a href="https://github.com/robertpenner/as3-signals">as3-signals 0.9 BETA</a>. Other versions of these libraries make work correctly, but these particular versions have been tested with Foxhole.
+1. Download the required libraries. These include [Foxhole for Starling](https://github.com/joshtynjala/foxhole-starling/), [Starling Framework](http://gamua.com/starling/download/), [GTween](http://gskinner.com/libraries/gtween/), and [as3-signals](https://github.com/robertpenner/as3-signals). Please read the [Foxhole for Starling readme](https://github.com/joshtynjala/foxhole-starling/blob/master/README.md) file to find out which version of each library is required.
 2. In Flash Builder, select the **File** menu -> **New** -> **ActionScript Mobile Project**.
 3. Enter your **Project name**, **Project location** (the default is usually okay), and select an appropriate **Flex SDK version**. Then choose **Next**.
 
