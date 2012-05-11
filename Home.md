@@ -1,4 +1,5 @@
 * [Foxhole for Starling Examples](https://github.com/joshtynjala/foxhole-starling-examples) - Example projects and themes for Foxhole.
+* [Community Extensions](wiki/Foxhole-Community-Extensions) - Custom components and extensions contributed by the community.
 * [Setting Up Foxhole for Starling in Flash Builder](wiki/Setting-Up-Foxhole-for-Starling-in-Flash-Builder) - How to set up your Adobe Flash Builder project to use Foxhole for Starling.
 * [Getting Started with Foxhole for Starling](wiki/Getting-Started) - Some example code that shows you how to create a `Button` control.
 * [Official Foxhole Q&A on Starling Forums](http://forum.starling-framework.org/topic/official-foxhole-components-qa) - Need help with Foxhole? General questions? Please ask them here.
