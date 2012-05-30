@@ -24,11 +24,9 @@ To develop custom components for Foxhole, one should understand the basics of th
 
 * **Garbage collection.** After all references to the component have been removed, it becomes eligible for garbage collection to be handled by the Flash runtime.
 
-# Important Properties and Methods.
+# Important Methods.
 
-The following variables, properties, and methods are important parts of `FoxholeControl` and all component developers should be familiar with them.
-
-## Methods
+The following functions are core parts of `FoxholeControl` and all component developers should be familiar with them.
 
 Any code appearing within the **constructor** should be kept to a minimum. In general, most initialization code should appear within `initialize()` instead.
 
@@ -36,11 +34,11 @@ The **`initialize()`** method is called the first time that the component is add
 
 The **`invalidate()`** method should be called to tell the component that a property has changed and that it needs to redraw itself. Typically, this method is called within a setter function. It takes one or more flags as arguments to inform the component what has changed. The component may use these flags to focus on redrawing only a subset of itself if some parts are able to remain the same.
 
-The **`draw`** method is called immediately before the component is rendered by Starling. This is where it may commit property changes, calculate an ideal size, and layout its children.
+The **`draw`** method is called immediately before the component is rendered by Starling. You should override it to commit property changes, calculate an ideal size, and layout children.
 
-The **`isInvalid()`** method is used to determine if a specific flag has been set with `invalidate()`. Use this in `draw()` to determine which parts of the component need to be redrawn.
+The **`isInvalid()`** method is used to determine if a specific flag has been set with `invalidate()`. Call this in `draw()` to determine which parts of the component need to be redrawn.
 
-The **`setSizeInternal()`** method is used to specify ideal dimensions. It chooses between explicit and ideal dimensions to calculate the final "actual" dimensions used for layout. See the section below for more detailed information on component sizing.
+The **`setSizeInternal()`** method is called to specify ideal dimensions. It chooses between explicit and ideal dimensions to calculate the final "actual" dimensions used for layout. The final argument determines if the component should invalidate after adjusting the dimensions. If you call tduring validation, then you should probably pass `false`. Otherwise, the component will end up redrawing itself every render cycle, which you probably don't want. See the section below for more detailed information on component sizing.
 
 ## Component Dimensions
 
@@ -58,6 +56,8 @@ The **`actualWidth` and `actualHeight` variables** are the values returned by th
 A custom component should pass its ideal calculated dimensions to the **`setSizeInternal()` method** before the layout phase. This method will determine if the dimensions were already set explicitly. If so, the ideal values will be ignored, and the `actualWidth` and `actualHeight` variables will be set to the explicit dimensions. If not, they will be set to the ideal dimensions instead.
 
 If explicit dimensions have been set, and you want to use the component's ideal dimensions instead, pass `NaN` to the `width` and `height` setters.
+
+The **`minWidth` and `minHeight` properties** are used by `setSizeInternal()` to adjust the ideal dimensions to a minimum value. `minWidth` and `minHeight` do _not_ affect explicit dimensions in any way.
 
 # Useful Properties
 
