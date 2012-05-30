@@ -24,7 +24,7 @@ To develop custom components for Foxhole, one should understand the basics of th
 
 * **Garbage collection.** After all references to the component have been removed, it becomes eligible for garbage collection to be handled by the Flash runtime.
 
-# Important Methods.
+# Important Methods
 
 The following functions are core parts of `FoxholeControl` and all component developers should be familiar with them.
 
