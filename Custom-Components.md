@@ -38,7 +38,7 @@ The `draw()` method is called immediately before the component is rendered by St
 
 The `isInvalid()` method is used to determine if a specific flag has been set with `invalidate()`. Call this in `draw()` to determine which parts of the component need to be redrawn.
 
-The `setSizeInternal()` method is called to specify ideal dimensions. It chooses between explicit and ideal dimensions to calculate the final "actual" dimensions used for layout. The final argument determines if the component should invalidate after adjusting the dimensions. If you call tduring validation, then you should probably pass `false`. Otherwise, the component will end up redrawing itself every render cycle, which you probably don't want. See the section below for more detailed information on component sizing.
+The `setSizeInternal()` method is called to specify ideal dimensions. It chooses between explicit and ideal dimensions to calculate the final "actual" dimensions used for layout. The final argument determines if the component should invalidate after adjusting the dimensions. If you call it during validation (during `draw()`, basically), then you should probably pass `false`. Otherwise, the component will end up redrawing itself every render cycle, which you probably don't want. See the section below for more detailed information on component sizing.
 
 ## Component Dimensions
 
