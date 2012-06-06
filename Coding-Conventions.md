@@ -30,8 +30,8 @@ The terms "public" and "private" are used below in a general sense. When the spe
 ## Class Organization
 In general, classes should be organized in the following manner:
 
-1. Static Variables
-2. Static Functions
+1. `static` Variables
+2. `static` Functions
 3. Constructor
 4. Member Variables and Properties
 5. `public` Member Functions
@@ -41,6 +41,7 @@ In general, classes should be organized in the following manner:
 ### Additional Notes on Class Organization
 * Public getters and setters should appear immediately after the private variable that they expose.
 * In general, within a function category (such as `public` or `protected`), overridden functions should appear first, followed by new functions, followed by event listeners. If there's a mix of event listeners and signal listeners, signal listeners should appear before event listeners.
+* Static functions should follow the same access level ordering as member functions.
 
 ## `this`
 The `this` keyword should be used to reference member variables and functions. The author is particularly serious about this one, in case you didn't notice when you looked at the Foxhole source code.
