@@ -19,4 +19,4 @@ The same Kitchen Sink example, altered to use the [Azure theme](https://github.c
 
 ![Screenshot of Rivers of Olympus Options Screen](http://flashtoolbox.com/foxhole-starling/showcase/images/rivers-of-olympus.jpg)
 
-[Rivers of Olympus](http://bowlerhatgames.com/mobile-games/rivers-of-olympus/) by [Bowler Hat Games](http://bowlerhatgames.com/), available for iOS, Android, Kindle Fire, and NOOK Color.
+[Rivers of Olympus](http://bowlerhatgames.com/mobile-games/rivers-of-olympus/) by [Bowler Hat Games](http://bowlerhatgames.com/), available for iOS, Android, Kindle Fire, and NOOK Color. This screenshot of the options screen includes the `List` component (with `DefaultItemRenderer` displaying accessory views), `Label`, `Button`, `Slider`, `PickerList`, and `ToggleSwitch`.
