@@ -49,4 +49,4 @@ The `this` keyword should be used to reference member variables and functions. T
 ## Documentation
 * Use <a href="http://help.adobe.com/en_US/flex/using/WSd0ded3821e0d52fe1e63e3d11c2f44bb7b-7fed.html">asdoc comments</a> for all public APIs.
 * Mark private APIs `@private` so that they are hidden from the generated HTML. If needed, they may still contain a description, but it will only be seen when reading the source code.
-* Use `&lt;code&gt;` tags when referring to specific classes, variables, properties, and functions in your descriptions.
+* Use `<code></code>` tags when referring to specific classes, variables, properties, and functions in your descriptions.
