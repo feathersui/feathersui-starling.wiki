@@ -8,11 +8,12 @@ The terms "public" and "private" are used below in a general sense. When the spe
 * One empty line should appear between member functions.
 
 ## Line Length
-Try to keep lines shorter than 80 characters. If a statement is longer than 80 characters, try to break it before 80, and continue on the next line with one indent more than the first line.
+* Try to keep lines shorter than 80 characters. If a statement is longer than 80 characters, try to break it before 80, and continue on the next line with one indent more than the first line.
+* Particularly messy `if` statements should be organized with extra braces and new lines to make them as readable as possible.
 
 ## Braces
 * All opening braces `{` should be placed on a new line. Braces should not appear at the end of the line.
-* All if/for/while and other constructs must use braces, even if their content is only one line.
+* All if/for/while and other constructs must always use braces, even if the language considers them optional for content that is only one line.
 
 ## Naming
 * Names should be descriptive and clear. Extreme brevity is not a goal.
@@ -28,6 +29,7 @@ Try to keep lines shorter than 80 characters. If a statement is longer than 80 c
 
 ## Class Organization
 In general, classes should be organized in the following manner:
+
 1. Static Variables
 2. Static Functions
 3. Constructor
