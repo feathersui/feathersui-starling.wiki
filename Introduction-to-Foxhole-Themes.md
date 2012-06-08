@@ -24,6 +24,6 @@ Since we're using ActionScript, we add an initializer function for the `Button` 
         }
     }
 
-An initializer function might check against many different possible names for buttons. Usually, names are declared for subcomponents (such as the `ToggleSwitch` or `Slider` thumbs) or you might create names specifically for a game or application that you are developing. For instance, you might want to display some buttons a realistic skeuomorphic style and others in a more simplified flat style.
+An initializer function might check against many different possible names for buttons. Usually, names are declared for subcomponents (such as the `ToggleSwitch` or `Slider` thumbs) or you might create names specifically for a game or application that you are developing. For instance, you might want to display some buttons with a realistic 3Dish style and others in a more simplified flat style.
 
 Some example themes are available as part of the [foxhole-starling-examples](https://github.com/joshtynjala/foxhole-starling-examples) project.
