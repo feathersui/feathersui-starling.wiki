@@ -1,6 +1,6 @@
 Themes in Foxhole are classes that watch the display list for new children and automatically apply skins to Foxhole components.
 
-The official examples themes extend a class named `AddedWatcher`. An `AddedWatcher` listens for `Event.ADDED` on the display list. This is a bubbling event, so the `AddedWatcher` knows when absolutely anything is added to the display list. When it encounters a Foxhole component datatype that it recognizes (such as `Button`, `Slider` or `ToggleSwitch`) and the instance matches some other identifying parameters (explained below), it applies the appropriate skin to the component.
+The official examples themes extend a class named `AddedWatcher`. An `AddedWatcher` listens for `Event.ADDED` on the display list. This is a bubbling event, so the `AddedWatcher` knows when absolutely anything is added to the display list. When it encounters a Foxhole component datatype that it recognizes (such as `Button`, `Slider` or `ToggleSwitch`), the theme applies an appropriate skin to the component.
 
 A good way to understand how the theming works is to think of it as being a bit like simplified CSS selectors.
 
@@ -8,7 +8,7 @@ When you create an `AddedWatcher`, you add an "initializer" function for each ty
 
 Inside the initializer function, you can check the `nameList` of the component instance for a specific name. For instance, the thumb on a `ToggleSwitch` has a name `"foxhole-toggle-switch-thumb".` Names work kind of like CSS classes. A single instance can have many "names" and many instances may share a particular name.
 
-So, if Foxhole themes had a CSS-like dialect, we might create a declaration like this:
+So, if Foxhole themes had a CSS-like dialect, we might create a declaration like this to skin a toggle switch's thumb:
 
     Button.foxhole-toggle-switch-thumb {}
 
