@@ -4,9 +4,9 @@ The official examples themes extend a class named `AddedWatcher`. An `AddedWatch
 
 A good way to understand how the theming works is to think of it as being a bit like simplified CSS selectors.
 
-When you create an `AddedWatcher`, you add an "initializer" function for each type. This is sort of like targeting a `div`, `span`, or another element in HTML.
+When you create an `AddedWatcher`, you add an "initializer" function for each type. This is sort of like targeting a `div`, `span`, or another element in HTML with CSS.
 
-Inside the initializer function, you can check the `nameList` of the component instance for a specific name. For instance, the thumb on a `ToggleSwitch` has a name `"foxhole-toggle-switch-thumb".` Names work kind of like CSS classes. A single instance can have many "names" and many instances may share a particular name.
+Inside the initializer function, you can get more specific by checking the `nameList` of the component instance for a specific name. For instance, the thumb on a `ToggleSwitch` has a name `"foxhole-toggle-switch-thumb".` Names work kind of like CSS classes. A single instance can have many "names" and many instances may share a particular name.
 
 So, if Foxhole themes had a CSS-like dialect, we might create a declaration like this to skin a toggle switch's thumb:
 
