@@ -1,4 +1,6 @@
-An AddedWatcher listens for `Event.ADDED` on the display list. This is a bubbling event, so it knows when absolutely anything is added to the display list. When it encounters a Foxhole component datatype that it recognizes (such as `Button`, `Slider` or `ToggleSwitch`) and matches some other identifying parameters, it applies the appropriate skin.
+Themes in Foxhole are classes that watch the display list for new children and automatically apply skins to Foxhole components.
+
+The official examples themes extend a class named `AddedWatcher`. An `AddedWatcher` listens for `Event.ADDED` on the display list. This is a bubbling event, so the `AddedWatcher` knows when absolutely anything is added to the display list. When it encounters a Foxhole component datatype that it recognizes (such as `Button`, `Slider` or `ToggleSwitch`) and the instance matches some other identifying parameters (explained below), it applies the appropriate skin to the component.
 
 A good way to understand how the theming works is to think of it as being a bit like simplified CSS selectors.
 
