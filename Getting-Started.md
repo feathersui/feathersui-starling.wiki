@@ -1,4 +1,4 @@
-In the following example, we'll create a Foxhole Button control.
+In the following example, we'll create a Foxhole Button control. This is a very simple demonstration that sets a label, adds an event listener, and applies a few skins. In a full application or game, the skinning would probably be done with a theme class instead, to avoid duplicate code. When you're done, be sure to take a look at the themes included with the [Foxhole for Starling Examples](https://github.com/joshtynjala/foxhole-starling-examples) to learn how theming works.
 
 First, let's create a couple of things we'll need from Starling. We need a texture atlas for the button's skins and the font image. We also need a BitmapFont. 
 
@@ -62,4 +62,4 @@ If you ever need to force a redraw of any Foxhole control, call `validate()`. Fo
     button.validate();
     trace( button.width, button.height ); // same as width and height of the defaultSkin texture
 
-For more sample code and some themes, check out the [Foxhole for Starling Examples](https://github.com/joshtynjala/foxhole-starling-examples).
+That should get you started with the basics of Foxhole for Starling. For more sample code and themes, check out the [Foxhole for Starling Examples](https://github.com/joshtynjala/foxhole-starling-examples). For more tutorials, return to the [Foxhole for Starling Wiki](wiki)
