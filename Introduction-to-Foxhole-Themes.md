@@ -18,6 +18,6 @@ We don't actually have declarative selectors in Foxhole at the moment, but we ca
         }
     }
 
-An initializer function can check for many different possible names for buttons. Usually, names are declared for subcomponents (such as the `ToggleSwitch` or `Slider` thumbs) or you might create names specifically for a game or application that you are developing. For instance, you might want to display some buttons with a realistic 3Dish style and others in a more simplified flat style.
+An initializer function can check for many different possible names for buttons. Usually, names are declared for subcomponents (such as the `ToggleSwitch` or `Slider` thumbs) or you might create names specifically for a game or application that you are developing. For instance, you might want to display some buttons with a realistic 3Dish style and others in a more simplified flat style. Or maybe you want back buttons to have an arrow-like shape to literally point back to the previous menu in your app. Simply add different names to each style of button to ensure that your theme will apply different skins to each.
 
 Some example themes are available as part of the [foxhole-starling-examples](https://github.com/joshtynjala/foxhole-starling-examples) project.
