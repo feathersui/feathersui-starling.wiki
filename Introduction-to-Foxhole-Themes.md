@@ -14,7 +14,7 @@ We don't actually have declarative selectors in Foxhole at the moment, but we ca
     {
         if(button.nameList.contains("foxhole-toggle-switch-thumb"))
         {
-            //found it
+            //add your skins to the toggle switch thumb here
         }
     }
 
