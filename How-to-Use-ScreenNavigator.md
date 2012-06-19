@@ -19,6 +19,16 @@ To show a specific screen, call [`showScreen()`](http://flashtoolbox.com/foxhole
 
 	this._navigator.showScreen( "mainMenu" );
 
+To access the currently visible screen, use the [`activeScreen`](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/controls/ScreenNavigator.html#activeScreen) property.
+
+	var mainMenu:MainMenuScreen = MainMenuScreen( this._navigator.activeScreen );
+
+You can also use [`activeScreenID`](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/controls/ScreenNavigator.html#activeScreenID) to get the `String` identifier for the active screen.
+
+To make the `ScreenNavigator` show nothing, call [`clearScreen()](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/controls/ScreenNavigator.html#clearScreen%28%29).
+
+	this._navigator.clearScreen();
+
 # Navigation
 
 If a particular screen dispatches an event or a signal, the `ScreenNavigator` can use it to automatically navigate to another screen.
@@ -140,3 +150,9 @@ The function receives the signal or event listener arguments.
 	{
 		navigateToURL( new URLRequest( "http://www.example.com/" ), "_blank" );
 	}
+
+#Links
+
+* [ScreenNavigator API Documentation](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/controls/ScreenNavigator.html)
+
+For more tutorials, return to the [Foxhole for Starling Wiki](./).
