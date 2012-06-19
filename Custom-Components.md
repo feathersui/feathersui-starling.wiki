@@ -74,3 +74,5 @@ These three phases are not a core part of `FoxholeControl`. They are not require
 # Helpful Properties
 
 The `isQuickHitAreaEnabled` property is similar to `mouseChildren` from the classic display list. However, it takes things a step further and limits the component's hit area to a simple rectangle, which can improve performance of touch hit tests. The rectangular hit area is automatically calculated based on the component's "actual" dimensions. This is most useful in buttons, but any component where the children don't need to receive touch events can benefit from it.
+
+For more tutorials, return to the [Foxhole for Starling Wiki](./).
