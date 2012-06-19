@@ -9,13 +9,13 @@ Create a `ScreenNavigator` like this:
 
 You may also set its `width` and `height`, but that's optional because the `ScreenNavigator` will automatically resize itself to fill the entire stage if you don't provide explicit dimensions.
 
-To add a new screen to the navigator, call `addScreen()` and pass in a `String` indentifier for the screen along with a `ScreenNavigatorItem`:
+To add a new screen to the navigator, call [`addScreen()`](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/controls/ScreenNavigator.html#addScreen%28%29) and pass in a `String` indentifier for the screen along with a [`ScreenNavigatorItem`](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/controls/ScreenNavigatorItem.html):
 
 	this._navigator.addScreen( "mainMenu", new ScreenNavigatorItem( MainMenuScreen ) );
 
 The first argument required by the `ScreenNavigatorItem` constructor is either a `Class` to instantiate or a `DisplayObject` that has already been instantiated. In this case, `MainMenuScreen` is another class in our project. There are a couple more arguments that the constructor supports, and we'll look at them later.
 
-To show a specific screen, call `showScreen()` and pass in the screen's identifier:
+To show a specific screen, call [`showScreen()`](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/controls/ScreenNavigator.html#showScreen%28%29) and pass in the screen's identifier:
 
 	this._navigator.showScreen( "mainMenu" );
 
@@ -98,4 +98,17 @@ Many of the transition managers have some properties that can be used to adjust 
 
 # Advanced Functionality
 
-The `ScreenNavigatorItem` event map can be used for more than just navigation. You can also call a function when an event or signal is dispatched.
+The `ScreenNavigatorItem` event map can be used for more than just navigation. You can also call a function when an event or signal is dispatched. Let's add a new signal to the main menu that will be dispatched when a "About Our Product" button is clicked. We want it to open a website in the browser.
+
+	this._navigator.addScreen( MAIN_MENU, new ScreenNavigatorItem( MainMenuScreen,
+	{
+		onOptions: OPTIONS,
+		onHomePage: mainMenuScreen_onHomePage
+	}));
+
+The function receives the signal or event listener arguments.
+
+	protected function mainMenuScreen_onHomePage( sender:MainMenuScreen ):void
+	{
+		navigateToURL( new URLRequest( "http://www.example.com/" ), "_blank" );
+	}
