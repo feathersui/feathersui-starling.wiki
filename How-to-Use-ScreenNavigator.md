@@ -25,7 +25,7 @@ To access the currently visible screen, use the [`activeScreen`](http://flashtoo
 
 You can also use [`activeScreenID`](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/controls/ScreenNavigator.html#activeScreenID) to get the `String` identifier for the active screen.
 
-To make the `ScreenNavigator` show nothing, call [`clearScreen()](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/controls/ScreenNavigator.html#clearScreen%28%29).
+To make the `ScreenNavigator` show nothing, call [`clearScreen()`](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/controls/ScreenNavigator.html#clearScreen%28%29).
 
 	this._navigator.clearScreen();
 
