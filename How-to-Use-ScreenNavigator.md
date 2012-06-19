@@ -83,15 +83,43 @@ Now we can navigate to the options screen from the main menu and then we can nav
 
 The third argument you can pass to the `ScreenNavigatorItem` constructor is an initializer object. This is a set of key-value pairs that map to properties on the screen being defined. When the screen is shown, each of these properties will be passed to the screen. If you have multiple screens that need to share some data, this is a useful way to ensure that they each have access to it. For instance, you might have an `OptionsData` class that stores things like audio volume and other common options.
 
+In our main app, we store the `OptionsData` instance.
+
+	this._optionsData = new OptionsData();
+
+Then, when we add our `OptionsScreen`, we pass it the `OptionsData` instance in using the initializer.
+
+	this._navigator.addScreen( OPTIONS, new ScreenNavigatorItem( OptionsScreen,
+	{
+		complete: MAIN_MENU
+	},
+	{
+		optionsData: this._optionsData
+	}));
+
+In `OptionsScreen`, we need to add a variable or a getter and setter for this data:
+
+	protected var _optionsData:OptionsData;
+	
+	public function get optionsData():OptionsData
+	{
+		return this._optionsData;
+	}
+	
+	public function set optionsData( value:OptionsData ):void
+	{
+		this._optionsData = value;
+	}
+
 # Transitions
 
 The `ScreenNavigator` class supports transition animations when changing screens. A number of useful transition "manager" classes are pre-defined in the [`org.josht.starling.foxhole.transitions`](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/transitions/package-detail.html) package. Many of these track the history of screens to add a little extra context to their animations. For instance, the [`ScreenSlidingStackTransitionManager`](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/transitions/ScreenSlidingStackTransitionManager.html) stores a stack of recent screens to intelligently choose the direction a screen slides in from when it is shown (either the left side or the right side).
 
-To use the `ScreenSlidingStackTransitionManager`, we simply need to instantiate it and pass in the `ScreenNavigator`.
+To use the `ScreenSlidingStackTransitionManager`, we simply need to pass a `ScreenNavigator` instance to the constructor.
 
-	this._transitionManager = new ScreenSlidingStackTransitionManager(this._navigator);
+	this._transitionManager = new ScreenSlidingStackTransitionManager( this._navigator );
 
-Many of the transition managers have some properties that can be used to adjust the animation. For instance, the `ScreenSlidingStackTransitionManager` exposes the duration of the animation and the easing function.
+Many of the transition managers expose some properties that can be used to adjust the animation. For instance, the `ScreenSlidingStackTransitionManager` exposes the duration of the animation and the easing function.
 
 	this._transitionManager.duration = 0.4;
 	this._transitionManager.ease = Cubic.easeOut;
