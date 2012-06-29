@@ -6,6 +6,7 @@
 
 # Official Tutorials
 * [Setting Up Foxhole for Starling in Flash Builder](wiki/Setting-Up-Foxhole-for-Starling-in-Flash-Builder) - How to set up your Adobe Flash Builder project to use Foxhole for Starling.
+* [Common Issues FAQ](wiki/Common-Issues-FAQ) - Help for some issues that you might encounter when you first start using Foxhole.
 * [Getting Started with Foxhole for Starling](wiki/Getting-Started) - Some example code that shows you how to create a `Button` control.
 * [How To Use ScreenNavigator](wiki/How-to-Use-ScreenNavigator) - A detailed guide demonstrating the capabilities of the `ScreenNavigator` component.
 * [Introduction to Foxhole Themes](wiki/Introduction-to-Foxhole-Themes) - Explains how Foxhole theming works.
