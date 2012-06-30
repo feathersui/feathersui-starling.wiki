@@ -6,6 +6,6 @@ Have you instantiated a theme? If not, have you provided your own skins? The Fox
 
 ## When I test in FlashDevelop or IntelliJ with one of the example themes, why do the Foxhole components appear very small?
 
-The Foxhole themes included as examples scale based on DPI to ensure that the components are the same physical size on different screens. Unlike Flash Builder, other IDEs don't seem to inform ADL (AIR Debug Launcher) that a specific device needs a custom DPI value to be simulated properly.
+The Foxhole themes that are included as examples scale based on DPI to ensure that the components and text display at the same physical size (as in inches or centimeters) on different screens. Unlike Flash Builder, other IDEs don't seem to inform ADL (AIR Debug Launcher) that a specific device needs a custom DPI value to be simulated properly.
 
 To get everything to scale correctly, add `-XscreenDPI [dpi]` to ADL's command line arguments (your IDE should expose a field for this somewhere). Pass in the appropriate DPI for the device that you want to simulate. For example, to simulate an iPhone with a Retina display, you would use `-XscreenDPI 326`. The Wikipedia article [List of displays by pixel density](http://en.wikipedia.org/wiki/List_of_displays_by_pixel_density) provides a useful list of DPI values (and screen resolutions) for many different devices that you might want to simulate.
