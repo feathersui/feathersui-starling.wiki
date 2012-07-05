@@ -12,6 +12,6 @@ Once you're familiar with Starling, please follow the steps below to set up your
 
 4. In the next section, select the appropriate mobile platform settings for iOS and Android. Often, you will not need to change anything in this section. Choose **Next**.
 5. In the final **Build Settings** section, go into the **Source path** tab and add each of the required libraries. If you prefer to use a compiled SWC for any of the libraries instead, SWCs can be added in the **Library path** tab. As a final alternative, you can combine the source files for all required libraries in your projects main **src** folder.
-7. Open your project's ***-app.xml** file. Inside the `<initialWindow>` section, add `<renderMode>direct</renderMode>`.
+6. Open your project's ***-app.xml** file. Inside the `<initialWindow>` section, add `<renderMode>direct</renderMode>`.
 
 Your project is ready. If you're unsure how to proceed, start by using the code in the **Create your Game** section of the [Starling First Steps Tutorial](http://gamua.com/starling/first-steps/). Then take a look at the [Foxhole Getting Started Tutorial](Getting-Started). Finally, you probably want to take a peek at the [Foxhole for Starling Examples](https://github.com/joshtynjala/foxhole-starling-examples).
