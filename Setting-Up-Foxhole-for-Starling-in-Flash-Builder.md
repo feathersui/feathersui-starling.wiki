@@ -11,7 +11,10 @@ Once you're familiar with Starling, please follow the steps below to set up your
     > _Adobe AIR 3.2_ is the minimum runtime version required to use Starling on a mobile device. If your Flex SDK doesn't include AIR SDK version 3.2 or newer, you will need to [download the latest version of the Adobe AIR SDK](http://www.adobe.com/go/air_sdk/) and [overlay the AIR SDK onto your Flex SDK](http://helpx.adobe.com/x-productkb/multi/troubleshoot-e-adept-request-expired.html) manually.
 
 4. In the next section, select the appropriate mobile platform settings for iOS and Android. Often, you will not need to change anything in this section. Click **Next**.
-5. In the final **Build Settings** section, go into the **Source path** tab and add each of the required libraries. If you prefer to use a compiled SWC for any of the libraries instead, SWCs can be added in the **Library path** tab. As a final alternative, you can combine the source files for all required libraries in your projects main **src** folder.
+5. In the final **Build Settings** section, add all of the required libraries to the project. You have three options.
+  * Go into the **Source path** tab, and click **Add Folder...** to select the main source folders for each of the libraries.
+  * If you prefer to use a compiled SWC, SWCs can be added in the **Library path** tab by clicking the **Add SWC...** button and selecting the SWC file from the file system.
+  * Finally, you can choose to do nothing on this tab and combine the source files for all required libraries in your project's main **src** folder.
 6. Click **Finish**.
 7. Open your project's ***-app.xml** file. Inside the `<initialWindow>` section, add `<renderMode>direct</renderMode>`.
 
