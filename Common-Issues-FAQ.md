@@ -15,6 +15,6 @@ To get everything to scale correctly, add `-XscreenDPI [dpi]` to ADL's command l
 Foxhole components use a system of invalidation to delay expensive redraws a bit so that you can change multiple properties at a time. If you haven't set the `width` and `height` explicitly, they will automatically resize themselves to a set of "ideal" dimensions. However, this doesn't happen until they validate/redraw. You can short-circuit the delay on validation, and make it happen immediately, by calling the `validate()` function yourself.
 
 	label.text = "hello";
-	trace( label.width ); // 0
-	label.validate(); //draw yourself, now!
-	trace( label.width ); // 150 (or an appropriate value for the font you chose)
+	trace( label.width );	// 0
+	label.validate();		//draw yourself, now!
+	trace( label.width );	// 150 (or an appropriate value for the font you chose)
