@@ -59,7 +59,7 @@ Our button isn't ready yet, though. It has no skin. If you were to run the examp
     
 	this.button.defaultSkin = new Image( this.atlas.getTexture("button-up-skin") );
 
-Buttons can have many states depending on things like whether they are being hovered over, pressed, and if they are selected or disabled. If you do not have a skin defined for a specific state, the button will fall back to its default skin. In general, it's generally best to use the skin meant for the button's **up** state as the default skin.
+Buttons can have many states depending on things like whether they are being hovered over, pressed, and if they are selected or disabled. If you do not have a skin defined for a specific state, the button will fall back to its default skin. In general, it's best to use the skin meant for the button's **up** state as the default skin.
 
 We'll also provide a down skin:
 
