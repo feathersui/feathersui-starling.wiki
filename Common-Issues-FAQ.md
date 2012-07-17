@@ -18,3 +18,5 @@ Foxhole components use a system of invalidation to delay expensive redraws a bit
 	trace( label.width );	// 0
 	label.validate();		//draw yourself, now!
 	trace( label.width );	// 150 (or an appropriate value for the font you chose)
+
+Please note that the component must be on the display list for `validate()` to work. A call to `validate()` does nothing if the component doesn't have access to the stage.
