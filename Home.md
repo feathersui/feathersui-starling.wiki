@@ -5,19 +5,19 @@
 * [Submit Bugs and Feature Requests](issues) - Please use the issue tracker here on Github.
 
 # Official Tutorials
-* [Setting Up Foxhole for Starling in Flash Builder](wiki/Setting-Up-Foxhole-for-Starling-in-Flash-Builder) - How to set up your Adobe Flash Builder project to use Foxhole for Starling.
-* [Common Issues FAQ](wiki/Common-Issues-FAQ) - Help for some issues that you might encounter when you first start using Foxhole.
-* [Getting Started with Foxhole for Starling](wiki/Getting-Started) - Some example code that shows you how to create a `Button` control.
-* [How To Use ScreenNavigator](wiki/How-to-Use-ScreenNavigator) - A detailed guide demonstrating the capabilities of the `ScreenNavigator` component.
-* [Introduction to Foxhole Themes](wiki/Introduction-to-Foxhole-Themes) - A guide to using the example themes.
-* [Creating a Custom Foxhole Theme](wiki/Creating-a-Custom-Foxhole-Theme) - Explains in more detail how Foxhole theming works.
-* [Custom Component Development](wiki/Custom-Components) - For advanced developers looking to create their own custom Foxhole components.
+* [Setting Up Foxhole for Starling in Flash Builder](Setting-Up-Foxhole-for-Starling-in-Flash-Builder) - How to set up your Adobe Flash Builder project to use Foxhole for Starling.
+* [Common Issues FAQ](Common-Issues-FAQ) - Help for some issues that you might encounter when you first start using Foxhole.
+* [Getting Started with Foxhole for Starling](Getting-Started) - Some example code that shows you how to create a `Button` control.
+* [How To Use ScreenNavigator](How-to-Use-ScreenNavigator) - A detailed guide demonstrating the capabilities of the `ScreenNavigator` component.
+* [Introduction to Foxhole Themes](Introduction-to-Foxhole-Themes) - A guide to using the example themes.
+* [Creating a Custom Foxhole Theme](Creating-a-Custom-Foxhole-Theme) - Explains in more detail how Foxhole theming works.
+* [Custom Component Development](Custom-Components) - For advanced developers looking to create their own custom Foxhole components.
 
 # Contributing
-* [Coding Conventions](wiki/Coding-Conventions) - Style and architecture guidelines for contributions.
+* [Coding Conventions](Coding-Conventions) - Style and architecture guidelines for contributions.
 
 # Community Links
-* [Community Extensions](wiki/Foxhole-Community-Extensions) - Custom components and extensions contributed by the community.
+* [Community Extensions](Foxhole-Community-Extensions) - Custom components and extensions contributed by the community.
 
 # Screenshots
 
