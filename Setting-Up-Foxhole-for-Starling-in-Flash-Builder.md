@@ -16,6 +16,6 @@ Once you're familiar with Starling, please follow the steps below to set up your
   * If you prefer to use a compiled SWC, SWCs can be added in the **Library path** tab by clicking the **Add SWC...** button and selecting the SWC file from the file system.
   * Finally, you can choose to do nothing on this tab and combine the source files for all required libraries in your project's main **src** folder.
 6. Click **Finish**.
-7. Open your project's ***-app.xml** file. Inside the `<initialWindow>` section, add `<renderMode>direct</renderMode>`.
+7. Open your project's **-app.xml** file. Inside the `<initialWindow>` section, add `<renderMode>direct</renderMode>`.
 
 Your project is ready. If you're unsure how to proceed, start by using the code in the **Create your Game** section of the [Starling First Steps Tutorial](http://gamua.com/starling/first-steps/). Then take a look at the [Foxhole Getting Started Tutorial](Getting-Started). Finally, you probably want to take a peek at the [Foxhole for Starling Examples](https://github.com/joshtynjala/foxhole-starling-examples).
