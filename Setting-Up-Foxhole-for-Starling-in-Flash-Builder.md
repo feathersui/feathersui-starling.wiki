@@ -14,7 +14,7 @@ Once you're familiar with Starling, please follow the steps below to set up your
 5. In the final **Build Settings** section, add all of the required libraries to the project. You have three options.
   * Go into the **Source path** tab, and click **Add Folder...** to select the main source folders for each of the libraries.
   * If you prefer to use a compiled SWC, SWCs can be added in the **Library path** tab by clicking the **Add SWC...** button and selecting the SWC file from the file system.
-  * Finally, you can choose to do nothing on this tab and combine the source files for all required libraries in your project's main **src** folder.
+  * As a final alternative, you may choose to add nothing on this tab, and instead, combine the source files for all required libraries in your project's main **src** folder.
 6. Click **Finish**.
 7. Open your project's **-app.xml** file. Inside the `<initialWindow>` section, add `<renderMode>direct</renderMode>`.
 
