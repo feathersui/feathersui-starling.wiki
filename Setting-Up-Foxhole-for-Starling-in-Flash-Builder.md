@@ -8,7 +8,7 @@ Once you're familiar with Starling, please follow the steps below to set up your
 2. In Flash Builder, select the **File** menu -> **New** -> **ActionScript Mobile Project**.
 3. Enter your **Project name**, **Project location** (the default is usually okay), and select an appropriate **Flex SDK version**. Then click **Next**.
 
-    > _Adobe AIR 3.2_ is the minimum runtime version required to use Starling on a mobile device. If your Flex SDK doesn't include AIR SDK version 3.2 or newer, you will need to [download the latest version of the Adobe AIR SDK](http://www.adobe.com/go/air_sdk/) and [overlay the AIR SDK onto your Flex SDK](http://helpx.adobe.com/x-productkb/multi/troubleshoot-e-adept-request-expired.html) manually.
+    > _Adobe AIR 3.2_ is the minimum runtime version required to use Starling on a mobile device. The default SDKs provided with Flash Builder 4.6 and earlier do not meet this minimum requirement. If you need to update your SDK, the [Adobe Gaming](http://gaming.adobe.com/) site conveniently allows you to [download the latest merged Flex and AIR SDKs](http://gaming.adobe.com/getstarted/).
 
 4. In the next section, select the appropriate mobile platform settings for iOS and Android. Often, you will not need to change anything in this section. Click **Next**.
 5. In the final **Build Settings** section, add all of the required libraries to the project. You have three options.
