@@ -4,14 +4,14 @@ If possible, try to limit the number of new objects you create in `initialize()`
 
 Some examples of things to avoid in `initialize()`:
 
-1) Don't `flatten()` anything yet. That takes too much time. Do it after the transition.
+* Don't `flatten()` anything yet. That takes too much time. Do it after the transition.
 
-2) Don't upload any new textures to the GPU. Ideally, you'll be using a texture atlas, and your `SubTexture` objects needed by the screen will already be created with calls to `atlas.getTexture()` before the screen is initialized.
+* Don't upload any new textures to the GPU. Ideally, you'll be using a texture atlas, and your `SubTexture` objects needed by the screen will already be created with calls to `atlas.getTexture()` before the screen is initialized.
 
-3) Don't create display objects that don't need to be visible immediately during the transition. If something isn't vitally important, you should consider creating it after the transition. For instance, you may have all sorts of powerups, enemies, and terrain in your game's level, but if it's not on screen during the transition, consider creating the objects later.
+* Don't create display objects that don't need to be visible immediately during the transition. If something isn't vitally important, you should consider creating it after the transition. For instance, you may have all sorts of powerups, enemies, and terrain in your game's level, but if it's not on screen during the transition, consider creating the objects later.
 
-4) Any long-running code that generates a level or does something non-visual that isn't needed for the transition can wait too.
+* Any long-running code that generates a level or does something non-visual that isn't needed for the transition can wait too.
 
-5) Don't access the file system during initialization of a screen. If you're using shared objects or files to store settings and stuff, load those values beforehand.
+* Don't access the file system during initialization of a screen. If you're using shared objects or files to store settings and stuff, load those values beforehand.
 
 Chances are that all the initialization will still take just as long to complete, but you'll be spreading it out to strategic times when the user won't notice that all that work is happening. Some animations in between help make the app look more responsive and they naturally make the user pause for a moment as their brain switches from watching to interacting.
