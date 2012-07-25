@@ -151,7 +151,7 @@ The function receives the signal or event listener arguments.
 		navigateToURL( new URLRequest( "http://www.example.com/" ), "_blank" );
 	}
 
-#Links
+# Related Links
 
 * [ScreenNavigator API Documentation](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/controls/ScreenNavigator.html)
 * [Optimizing ScreenNavigator Transitions](Optimizing-ScreenNavigator-Transitions)
