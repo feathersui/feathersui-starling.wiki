@@ -15,3 +15,5 @@ Some examples of things to avoid in `initialize()`:
 * Don't access the file system during initialization of a screen. If you're using shared objects or files to store settings and stuff, load those values beforehand.
 
 Chances are that all the initialization will still take just as long to complete, but you'll be spreading it out to strategic times when the user won't notice that all that work is happening. Some animations in between help make the app look more responsive and they naturally make the user pause for a moment as their brain switches from watching to interacting.
+
+For more tutorials, return to the [Foxhole for Starling Wiki](./).
