@@ -154,6 +154,6 @@ The function receives the signal or event listener arguments.
 #Links
 
 * [ScreenNavigator API Documentation](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/controls/ScreenNavigator.html)
-* [Optimizing ScreenNavigator Transitions](Optimizing-ScreenNavigator-Transitions)
+* [Optimizing ScreenNavigator Transitions][Optimizing-ScreenNavigator-Transitions]
 
 For more tutorials, return to the [Foxhole for Starling Wiki](./).
