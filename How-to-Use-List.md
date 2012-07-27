@@ -4,6 +4,20 @@ The [`List`](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/st
 
 # Item Renderers
 
+## Skinning Item Renderers Without a Theme
+
+If you want to skin a list's item renderers, but you aren't using a theme, you can take advantage of the `itemRendererFactory` property on the `List` class. By default, lists simply instantiate the class specified with the `itemRendererType` property, but you can pass a function to the `itemRendererFactory` property. The factory will create an `IListItemRenderer` instance, and it has the opportunity to set properties, including skins.
+
+In the example below, an `itemRendererFactory` creates a `DefaultListItemRenderer` with a skin a text format.
+
+	list.itemRendererFactory = function():IListItemRenderer
+	{
+		var renderer:DefaultListItemRenderer = new DefaultListItemRenderer();
+		renderer.defaultSkin = new Image(texture);
+		renderer.defaultTextFormat = new BitmapFontTextFormat(font);
+		return renderer;
+	}
+
 # Performance Tips
 
 ## Virtual Layouts
