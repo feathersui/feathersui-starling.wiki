@@ -1,5 +1,5 @@
 # Important Links
-* [Foxhole API Documentation](https://flashtoolbox.com/foxhole-starling/documentation/) - Generated API reference for all Foxhole for Starling classes.
+* [Foxhole API Documentation](http://flashtoolbox.com/foxhole-starling/documentation/) - Generated API reference for all Foxhole for Starling classes.
 * [Foxhole for Starling Examples](https://github.com/joshtynjala/foxhole-starling-examples) - Example projects and themes for Foxhole.
 * [Official Foxhole Section on Starling Forums](http://forum.starling-framework.org/forum/foxhole) - Need help with Foxhole? General questions? Please ask them here. Everyone welcome.
 * [Submit Bugs and Feature Requests](issues) - Please use the issue tracker here on Github.
