@@ -36,6 +36,8 @@ To test it out, let's create a button (on the next line, after we've created the
 
 That's it! The theme was ready to go before we added the button, and anything else that we add to the display list after this will be skinned too.
 
+Most of the [Foxhole example apps](https://github.com/joshtynjala/foxhole-starling-examples) use themes. Take a look at the source code for these projects to see how they initialize their themes in the context of a larger app.
+
 ## File Size Warning
 
 The example themes generally skin every available component in Foxhole. This means that all Foxhole components will be compiled into your application, including the ones that you don't actually use. To save on file size, you should consider removing references to all components that you are not using from your app's local copy of the theme.
