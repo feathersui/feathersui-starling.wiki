@@ -1,6 +1,38 @@
-A theme in Foxhole is an object that watches the display list for when new children are added, and it automatically applies skins to Foxhole components based on some simple rules. Themes make it easy to put all of your code for component skinning in one place instead of mixed in everywhere (and possibly duplicated) in your app or game's code. A number of sample themes are available from the [foxhole-starling-examples](https://github.com/joshtynjala/foxhole-starling-examples) project.
+A theme in Foxhole is an object that watches the display list for when new children are added, and it automatically applies skins to Foxhole components based on some simple rules. Themes make it easy to put all of your code for component skinning in one place instead of mixed in everywhere (and possibly duplicated) throughout your app's code. A number of sample themes are available from the [foxhole-starling-examples](https://github.com/joshtynjala/foxhole-starling-examples) project.
 
-**Note:** This document is currently incomplete.
+# Initializing a Theme
+
+In the following example, we'll use the example [MinimalTheme](https://github.com/joshtynjala/foxhole-starling-examples/tree/master/MinimalTheme).
+
+In your project's root Starling display object, add an `Event.ADDED_TO_STAGE` listener in the constructor.
+
+	public function Main()
+	{
+		this.addEventListener( Event.ADDED_TO_STAGE, addedToStageHandler );
+	}
+
+	private function addedToStageHandler( event:Event ):void
+	{
+		// more here later
+	}
+
+Next, let's add a member variable for the theme:
+
+	private var theme:MinimalTheme;
+
+Next, inside the listener, the first thing we should do, before we initialize anything else in our app, is instantiate the theme:
+
+	this.theme = new MinimalTheme( this.stage );
+
+To test it out, let's create a button (on the next line, after we've created the theme):
+
+	var button:Button = new Button();
+	button.label = "Click Me!";
+	button.x = 200;
+	button.y = 150;
+	this.addChild( button );
+
+That's it! The theme watches the display list for new components that are added, so anything else you add to the display list will be skinned too.
 
 ## File Size Warning
 
