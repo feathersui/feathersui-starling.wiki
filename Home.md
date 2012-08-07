@@ -11,6 +11,7 @@
 * [How To Use ScreenNavigator](wiki/How-to-Use-ScreenNavigator) - A detailed guide demonstrating the capabilities of the `ScreenNavigator` component.
 * [Optimizing ScreenNavigator Transitions](wiki/Optimizing-ScreenNavigator-Transitions) - Tips for keeping the animation between screens nice and smooth.
 * [Introduction to Foxhole Themes](wiki/Introduction-to-Foxhole-Themes) - A guide to using the example themes.
+* [Skinning Child Components](wiki/Skinning-Child-Components) - Whether or not you use themes, learn how to skin a component's children.
 * [Creating a Custom Foxhole Theme](wiki/Creating-a-Custom-Foxhole-Theme) - Explains in more detail how Foxhole theming works.
 * [Custom Component Development](wiki/Custom-Components) - For advanced developers looking to create their own custom Foxhole components.
 
