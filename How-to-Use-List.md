@@ -14,7 +14,7 @@ In the example below, an `itemRendererFactory` creates a `DefaultListItemRendere
 	{
 		var renderer:DefaultListItemRenderer = new DefaultListItemRenderer();
 		renderer.defaultSkin = new Image(texture);
-		renderer.defaultTextFormat = new BitmapFontTextFormat(font);
+		renderer.defaultLabelProperties.textFormat = new BitmapFontTextFormat(font);
 		return renderer;
 	}
 
