@@ -67,7 +67,7 @@ We'll also provide a down skin:
 
 Next, we need to pass our font to the button for its label. Like with skins, the text format can be different for every button state too. In this case, we'll just provide a default text format that will be shared across all states.
 
-	this.button.defaultTextFormat = new BitmapFontTextFormat(this.font, 30, 0x000000);
+	this.button.defaultLabelProperties.textFormat = new BitmapFontTextFormat(this.font, 30, 0x000000);
 
 If we want to do something when the button is tapped or clicked, we should listen to the `onRelease` signal. Foxhole uses [as3-signals](https://github.com/robertpenner/as3-signals/) instead of events. They're pretty cool.
 
