@@ -1,6 +1,6 @@
 Don't consider this a comprehensive document on custom component development for Foxhole. That could probably easily fill a whole book. Instead, consider this an introduction to how the internals of Foxhole controls work. It's an evolving document that will probably be expanded in the future.
 
-The best way to go beyond the topics below is to look at the actual source code for components like `Button`, `Slider` and others included with Foxhole. If you have any questions, the [Foxhole Q&A thread](http://forum.starling-framework.org/topic/official-foxhole-components-qa) on the Starling forum is a good place to ask. It's open to beginners and experts alike on any Foxhole topic, so don't worry about "cluttering it up" or anything like that.
+The best way to go beyond the topics below is to look at the actual source code for components like `Button`, `Slider` and others included with Foxhole. If you have any questions, the [Foxhole section](http://forum.starling-framework.org/forum/foxhole) on the Starling forum is a good place to ask. It's open to beginners and experts alike on any Foxhole topic, so don't worry about "cluttering it up" or anything like that.
 
 # Component Lifecycle
 
