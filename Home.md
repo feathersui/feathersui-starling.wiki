@@ -23,7 +23,7 @@
 
 # Screenshots
 
-A few places where you can see Foxhole for Starling in action:
+Here's few places where you can see Foxhole for Starling in action. Did you release an app made with Foxhole? [Send me a link](http://joshblog.net/contact/). I'd be happy to take a look and maybe add a screenshot below.
 
 ![Screenshot of the Foxhole for Starling Kitchen Sink Example](http://flashtoolbox.com/foxhole-starling/showcase/images/kitchen-sink.jpg)
 
@@ -35,4 +35,4 @@ The same Kitchen Sink example, altered to use the [Azure theme](https://github.c
 
 ![Screenshot of Rivers of Olympus Options Screen](http://flashtoolbox.com/foxhole-starling/showcase/images/rivers-of-olympus.jpg)
 
-[Rivers of Olympus](http://bowlerhatgames.com/mobile-games/rivers-of-olympus/) by [Bowler Hat Games](http://bowlerhatgames.com/), available for iOS, Android, Kindle Fire, and NOOK Color. This screenshot of the options screen includes the List component (with DefaultItemRenderer displaying accessory views from the data provider), Label, Button, Slider, PickerList, and ToggleSwitch. All components use custom skins designed specifically for this game.
+[Rivers of Olympus](http://bowlerhatgames.com/mobile-games/rivers-of-olympus/) by [Bowler Hat Games](http://bowlerhatgames.com/), available for iOS, Android, Kindle Fire, and NOOK Color. This screenshot of the options screen includes the List component (with DefaultItemRenderer displaying accessory views from the data provider), Button, Slider, PickerList, ScreenHeader and ToggleSwitch. All components use custom skins designed specifically for Rivers of Olympus.
