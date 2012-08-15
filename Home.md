@@ -23,7 +23,7 @@
 
 # Screenshots
 
-Here's few places where you can see Foxhole for Starling in action. Did you release an app made with Foxhole? [Send me a link](http://joshblog.net/contact/). I'd be happy to take a look and maybe add a screenshot below.
+Here's few places where you can see Foxhole for Starling in action. Did you release an app made with Foxhole? [email me a link](http://joshblog.net/contact/) or [send a tweet my way](https://twitter.com/joshtynjala). I'd be happy to take a look and maybe add a screenshot below.
 
 ![Screenshot of the Foxhole for Starling Kitchen Sink Example](http://flashtoolbox.com/foxhole-starling/showcase/images/kitchen-sink.jpg)
 
