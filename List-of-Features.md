@@ -54,3 +54,5 @@ Foxhole includes many different components, including buttons, sliders, toggle s
   * Use events or signals to trigger navigation between screens (such as game menus).
   * Pass properties into screens, such as a shared settings object or other assets.
   * Specify animated transitions for switching screens.
+
+To learn more about Foxhole, return to the [Foxhole for Starling Wiki](./).
