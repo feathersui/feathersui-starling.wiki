@@ -5,7 +5,7 @@ Foxhole for Starling is a user interface component library built on the Starling
 * Designed with mobile devices in mind.
   * Optimized for performance on phones and tablets.
   * Supports multi-touch input.
-  * Scrolling with "throw" physics and elastic springy edges (andyou can select traditional desktop scrollbar and mouse wheel input, if needed).
+  * Scrolling with "throw" physics and elastic, springy edges (and you can select traditional desktop scrollbar and mouse wheel input, if needed).
   * Easy to scale for different screen dimensions and DPIs.
 * Simple, but powerful, component architecture.
   * Invalidation. Queues property changes until Starling render phase.
