@@ -9,7 +9,7 @@ Foxhole for Starling is a user interface component library built on the Starling
   * Easy to scale for different screen dimensions and DPIs.
 * Simple, but powerful, component architecture.
   * Invalidation. Queues property changes until Starling render phase.
-  * No vague getStyle()/setStyle() string look-ups. Strictly-typed properties for all skins and visual properties.
+  * No vague getStyle()/setStyle() look-ups with string keys. Strictly-typed properties for all skins and visual properties.
   * Uses as3-signals instead of events.
   * Factories and interfaces allow you to customize sub-components. For instance, select the type best suited for phone, tablet, or desktop.
   * Easy to understand for anyone familiar with Adobe Flex or the Flash Pro AS3 components.
