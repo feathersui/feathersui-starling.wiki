@@ -23,7 +23,7 @@ Foxhole for Starling is a user interface component library built on the Starling
   * Choice of text rendering between bitmap fonts and vector fonts drawn to textures. Can support custom text renderers too.
   * A powerful menu navigation system with transitions.
   * Drag and drop.
-  * Pop-up management.
+  * Pop-up management (with or without modality).
 
 ## Components
 
