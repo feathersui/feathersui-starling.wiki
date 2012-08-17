@@ -14,7 +14,8 @@ Foxhole for Starling is a user interface component library built on the Starling
   * Factories and interfaces allow you to customize sub-components. For instance, select the type best suited for phone, tablet, or desktop.
   * Easy to understand for anyone familiar with Adobe Flex or the Flash Pro AS3 components.
 * All components are fully skinnable using Starling display objects.
-  * Sub-components may be skinned through their parent, nesting indefinitely.
+  * Components typically resize themselves automatically based on the provided skin.
+  * Sub-components may be easily skinned through their parent, nesting indefinitely.
   * Supports "themes" that separate all skinning code from the rest of the application.
   * Scale 9, scale 3, and tiled image types for fluid resizing.
   * Smart image management that can swap textures without creating new objects.
