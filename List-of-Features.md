@@ -42,7 +42,7 @@ Foxhole includes many different components, including buttons, sliders, toggle s
   * A scrolling list of items with optional selection.
   * Swappable, customizable, layout algorithms.
   * Layout virtualization for improved performance (creates and reuses renderers only for visible data).
-  * Variable item dimensions.
+  * Variable item renderer dimensions.
   * Custom item renderers.
   * A robust default item renderer with label, icon, and "accessory" views with all the states that buttons provide.
   * A ListCollection class with data descriptors to support any type of data. Supports Array, Vector, and XMLList out of the box.
