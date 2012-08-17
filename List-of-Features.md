@@ -1,6 +1,6 @@
 Foxhole for Starling is a user interface component library built on the Starling framework, a GPU-accelerated 2D library for the Adobe Flash Runtimes. Here are just a few of the features that Foxhole offers.
 
-# Overview
+## Overview
 
 * Designed with mobile devices in mind.
   * Optimized for performance on phones and tablets.
