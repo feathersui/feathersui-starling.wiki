@@ -32,7 +32,7 @@ Foxhole includes many different components, including buttons, sliders, toggle s
 * Button
   * Appearance may be customized for each touch/mouse state, including up, hover, down, and disabled.
   * Optional toggle/selection behavior. Doubles the number of states.
-  * Customizable skins, icons, and label properties for each state, including defaults for states that are not uniquely skinned.
+  * Customizable skins, icons, and label properties for each state, including the ability to specify defaults when some states will not be uniquely skinned.
 * TextInput
   * Uses the operating system's native input controls for seamless selection and copy/paste behavior.
 * ScrollContainer
