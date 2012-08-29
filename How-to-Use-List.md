@@ -38,7 +38,7 @@ The default item renderer of a list is a subclass of [`Button`](http://flashtool
 	list.itemRendererProperties.iconPosition = Button.ICON_POSITION_TOP;
 	list.itemRendererProperties.gap = 10;
 
-Also just like buttons, the default item renderer has different touch states like down and hover. You can see how the skins for each state are customized in the [Getting Started](https://github.com/joshtynjala/foxhole-starling/wiki/Getting-Started) tutorial.
+Also just like buttons, the default item renderer has different touch states like down and hover. You can see how the skins for different states may be customized in the [Getting Started](https://github.com/joshtynjala/foxhole-starling/wiki/Getting-Started) tutorial.
 
 ## Accessories
 
