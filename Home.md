@@ -27,13 +27,9 @@
 
 Here's few places where you can see Foxhole for Starling in action. Did you release an app made with Foxhole? [Email me a link](http://joshblog.net/contact/) or [send a tweet my way](https://twitter.com/joshtynjala). I'd be happy to take a look and maybe add a screenshot below.
 
-![Screenshot of the Foxhole for Starling Kitchen Sink Example](http://flashtoolbox.com/foxhole-starling/showcase/images/kitchen-sink.jpg)
+![Screenshot of the Gridshock Screens](http://flashtoolbox.com/foxhole-starling/showcase/images/gridshock.jpg)
 
-[Kitchen Sink example](https://github.com/joshtynjala/foxhole-starling-examples/tree/master/KitchenSink) displayed with the [Minimal theme](https://github.com/joshtynjala/foxhole-starling-examples/tree/master/MinimalTheme).
-
-![Screenshot of the Foxhole for Starling Kitchen Sink Example](http://flashtoolbox.com/foxhole-starling/showcase/images/kitchen-sink-azure.jpg)
-
-The same Kitchen Sink example, altered to use the [Azure theme](https://github.com/joshtynjala/foxhole-starling-examples/tree/master/AzureTheme).
+[Gridshock](http://bowlerhatgames.com/tablet-games/gridshock-hd/) by [Bowler Hat Games](http://bowlerhatgames.com/), available for iOS, Android, Kindle Fire, and NOOK Color. This screenshot includes the leaderboards screen with the Button, List, and TabBar components, the options screen with the Button, List, ToggleSwitch, and Slider components, and the score submission screen with the Button and TextInput components. All components use custom skins designed specifically for Gridshock.
 
 ![Screenshot of Rivers of Olympus Options Screen](http://flashtoolbox.com/foxhole-starling/showcase/images/rivers-of-olympus.jpg)
 
