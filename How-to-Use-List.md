@@ -48,7 +48,7 @@ An accessory may be a label, an image, or any Starling display object, including
 
 The [Kitchen Sink example](http://flashtoolbox.com/foxhole-starling/examples/kitchen-sink/) uses accessories in the settings screens for several of the Foxhole components.
 
-## Custom Item Renderers
+# Custom Item Renderers
 
 If the default item renderer doesn't have the features that you need, the `List` component offers the ability to use custom item renderers instead. Custom item renderers must implement the [`IListItemRenderer`](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/controls/renderers/IListItemRenderer.html) interface. Ideally, they should also subclass [`FoxholeControl`](http://flashtoolbox.com/foxhole-starling/documentation/org/josht/starling/foxhole/core/FoxholeControl.html).
 
