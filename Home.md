@@ -21,7 +21,14 @@
 * [Coding Conventions](Coding-Conventions) - Style and architecture guidelines for contributions.
 
 # Community Links
-* [Community Extensions](Foxhole-Community-Extensions) - Custom components and extensions contributed by the community.
+* [Community Extensions](Foxhole-Community-Extensions) - Custom components and extensions available from the Foxhole developer community.
+
+# Platform UI Guidelines
+Please take a look at the official documentation linked below for some of the platforms that Foxhole supports. Become familiar with the guidelines for each platform and try to tailor the experience for the specific platform that your code is running on at any given moment. Cross-platform user interface libraries like Foxhole can be convenient and powerful, but do not forget that you are responsible for meeting the expectations of your users on each platform. One size rarely fits all.
+* [iOS Human Interface Guidelines](http://developer.apple.com/library/ios/#documentation/UserExperience/Conceptual/MobileHIG/Introduction/Introduction.html)
+* [Android Design Guidelines](http://developer.android.com/design/index.html)
+* [Mac OS X Human Interface Guidelines](https://developer.apple.com/library/mac/#documentation/userexperience/Conceptual/AppleHIGuidelines/Intro/Intro.html)
+* [Windows User Experience Interaction Guidelines](http://msdn.microsoft.com/en-us/library/windows/desktop/aa511258.aspx)
 
 # Screenshots
 
