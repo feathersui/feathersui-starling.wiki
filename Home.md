@@ -11,9 +11,3 @@ The [Feathers Documentation](http://wiki.starling-framework.org/feathers/start) 
 * [Skinning Child Components](wiki/Skinning-Child-Components) - Whether or not you use themes, learn how to skin a component's children.
 * [Creating a Custom Feathers Theme](wiki/Creating-a-Custom-Foxhole-Theme) - Explains in more detail how Feathers theming works.
 * [Custom Component Development](wiki/Custom-Components) - For advanced developers looking to create their own custom Feathers components.
-
-# Contributing
-* [Coding Conventions](Coding-Conventions) - Style and architecture guidelines for contributions.
-
-# Community Links
-* [Community Extensions](Foxhole-Community-Extensions) - Custom components and extensions available from the Feathers developer community.
