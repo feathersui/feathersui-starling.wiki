@@ -1,9 +1,0 @@
-As you skin Foxhole components, you will often find times when you need a way to pass skins and other properties to a component's children. With a theme, this is often as easy as declaring an initializer for a component type and the appropriate name given to it by its parent. For instance, you can create an initializer for a slider's thumb using the `Button` type and the `"foxhole-slider-thumb"` name. However, not everyone uses themes, and Foxhole provides another way to set the properties of subcomponents directly. Moreover, even if you're using a theme, you may need to reference that subcomponent through its parent's initializer. For instance, a slider's direction may be vertical or horizontal, so you may have different skins for each direction.
-
-Foxhole provides an interesting system for skinning nested components that will go down the hierarchy as deeply as you need.
-
-As an example, let's set the `defaultSkin` property on the horizontal scroll bar thumb inside a list. It's several levels deep, so makes a good example of a more complex case:
-
-    list.scrollerProperties.@horizontalScrollBarProperties.@thumbProperties.defaultSkin = new Image( texture );
-
-Notice the use of the attribute `@` operator here. This tells the system to create a properties object for a subcomponent, but only if it doesn't already exist. This allows you to set properties on a subcomponent from different places without accidentally overwriting any previous properties that may have been set. This system also ensures that objects are only created as needed. If you don't need to skin the horizontal scroll bar thumb's default skin from all the way up in the list that contains it, then the properties object for the thumb won't needed to be created.
