@@ -1,1 +1,6 @@
-All [Feathers Help](http://feathersui.com/help/) content is now hosted at http://feathersui.com/help/
+[![Build Status](https://travis-ci.org/BowlerHatLLC/feathers.svg?branch=master)](https://travis-ci.org/BowlerHatLLC/feathers)
+
+* [Feathers Website](https://feathersui.com/)
+* [Feathers Help](https://feathersui.com/help/)
+* [Feathers API Reference](https://feathersui.com/api-reference/)
+* [Starling Forum](https://forum.starling-framework.org/)
