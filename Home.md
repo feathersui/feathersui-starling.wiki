@@ -1,4 +1,8 @@
+## Build Status
+
 [![Build Status](https://travis-ci.org/BowlerHatLLC/feathers.svg?branch=master)](https://travis-ci.org/BowlerHatLLC/feathers)
+
+## Links
 
 * [Feathers Website](https://feathersui.com/)
 * [Feathers Help](https://feathersui.com/help/)
